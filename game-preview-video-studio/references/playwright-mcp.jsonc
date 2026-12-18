@@ -1,0 +1,11 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "playwright-video": {
+        "type": "local",
+        "command": ["npx", "-y", "@playwright/mcp@latest", "--caps=devtools"]
+      }
+    }
+  }
+}

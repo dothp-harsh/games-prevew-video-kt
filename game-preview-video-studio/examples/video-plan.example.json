@@ -1,0 +1,48 @@
+{
+  "project": "Example Game",
+  "tagline": "A clever challenge built around one great idea.",
+  "brandLabel": "GAMEPLAY PREVIEW",
+  "format": "landscape",
+  "fps": 30,
+  "fadeDuration": 0.24,
+  "output": "../exports/landscape/example-game-preview.mp4",
+  "theme": {
+    "background": "#111827",
+    "surface": "#1F2937",
+    "accent": "#73D7FF",
+    "text": "#F8FAFC",
+    "muted": "#C5D0DE",
+    "fontFamily": "Arial, Helvetica, sans-serif"
+  },
+  "intro": {
+    "enabled": true,
+    "duration": 1.8,
+    "eyebrow": "GAMEPLAY PREVIEW",
+    "title": "Example Game",
+    "subtitle": "A short, accurate description of its core loop"
+  },
+  "scenes": [
+    {
+      "file": "../raw/gameplay-feature-take-01.webm",
+      "start": 1.4,
+      "end": 6.8,
+      "label": "READ THE BOARD",
+      "caption": "Spot the pattern before you make your move."
+    },
+    {
+      "file": "../raw/gameplay-feature-take-01.webm",
+      "start": 8.2,
+      "end": 14.6,
+      "label": "MAKE YOUR MOVE",
+      "caption": "Every choice changes what happens next."
+    }
+  ],
+  "outro": {
+    "enabled": true,
+    "duration": 1.8,
+    "eyebrow": "YOUR TURN",
+    "title": "Example Game",
+    "subtitle": "Play the game and discover your next move."
+  },
+  "music": null
+}

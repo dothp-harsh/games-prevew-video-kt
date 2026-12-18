@@ -1,0 +1,19 @@
+{
+  "name": "gameplay-feature-take-01",
+  "url": "http://localhost:5173",
+  "headless": true,
+  "viewport": { "width": 1920, "height": 1080 },
+  "deviceScaleFactor": 1,
+  "waitUntil": "domcontentloaded",
+  "waitForSelector": "canvas",
+  "startWaitMs": 1800,
+  "endWaitMs": 900,
+  "actions": [
+    { "type": "wait", "ms": 1200, "label": "Let the title screen settle" },
+    { "type": "click", "selector": "button.start-button", "afterMs": 700, "label": "Start a real game session" },
+    { "type": "waitFor", "selector": "canvas.game-canvas", "state": "visible", "label": "Wait for gameplay canvas" },
+    { "type": "move", "x": 960, "y": 540, "steps": 10, "label": "Move pointer into the play area" },
+    { "type": "wait", "ms": 3500, "label": "Capture a gameplay beat" },
+    { "type": "screenshot", "file": "feature-beat", "label": "Save a review frame" }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "game-preview-video-studio-tools",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Deterministic gameplay video recording and composition tools for OpenCode agents",
+  "scripts": {
+    "record": "node record.mjs",
+    "compose": "node compose.mjs",
+    "inspect": "node inspect-video.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.57.0",
+    "sharp": "^0.34.5"
+  }
+}

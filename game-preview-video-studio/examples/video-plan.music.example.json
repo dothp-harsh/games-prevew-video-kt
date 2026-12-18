@@ -1,0 +1,20 @@
+{
+  "project": "Example Game",
+  "tagline": "A short and accurate game description.",
+  "format": "landscape",
+  "fps": 30,
+  "output": "../exports/landscape/example-game-preview-with-music.mp4",
+  "theme": {
+    "background": "#101827",
+    "accent": "#70D6FF",
+    "text": "#F7FAFC",
+    "muted": "#C4CDD8",
+    "fontFamily": "Arial, Helvetica, sans-serif"
+  },
+  "intro": { "enabled": true, "duration": 1.6, "title": "Example Game", "subtitle": "A true-to-game preview" },
+  "scenes": [
+    { "file": "../raw/gameplay-feature-take-01.webm", "start": 1.4, "end": 9.4, "label": "GAMEPLAY", "caption": "A genuine gameplay moment." }
+  ],
+  "outro": { "enabled": true, "duration": 1.8, "title": "Example Game", "subtitle": "Play now" },
+  "music": { "file": "../audio/user-supplied-track.mp3", "volume": 0.16, "fadeOut": 1.5 }
+}
